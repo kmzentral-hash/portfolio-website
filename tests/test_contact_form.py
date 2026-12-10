@@ -38,8 +38,16 @@ class ContactFormTests(unittest.TestCase):
         self.assertEqual(email.get("type"), "email")
         self.assertEqual(email.get("autocomplete"), "email")
         self.assertIn("required", email)
+        self.assertEqual(
+            email.get("aria-describedby"),
+            "contact-email-help contact-email-error",
+        )
         self.assertEqual(self.html.count('name="email"'), 1)
         self.assertIn('<label for="contact-email">', self.html)
+        self.assertIn(
+            '<p id="contact-email-error" class="field-error" role="alert" hidden></p>',
+            self.html,
+        )
         self.assertEqual(self.parser.fields["topic"].get("name"), "topic")
         self.assertEqual(self.parser.fields["message"].get("name"), "message")
 

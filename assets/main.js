@@ -52,6 +52,8 @@ const form = document.querySelector('#contact');
 if (form) {
   const draft = document.querySelector('#draft');
   const status = document.querySelector('#contact-status');
+  const emailField = document.querySelector('#contact-email');
+  const emailError = document.querySelector('#contact-email-error');
   const submitButton = form.querySelector('button[type="submit"]');
   let isSubmitting = false;
 
@@ -60,9 +62,31 @@ if (form) {
     status.setAttribute('role', isError ? 'alert' : 'status');
   }
 
+  function validateEmail() {
+    const validity = emailField.validity;
+    const message = validity.valueMissing
+      ? 'Bitte geben Sie Ihre E-Mail-Adresse ein.'
+      : validity.typeMismatch
+        ? 'Bitte geben Sie eine gültige E-Mail-Adresse ein.'
+        : validity.tooLong
+          ? 'Die E-Mail-Adresse darf höchstens 254 Zeichen enthalten.'
+          : '';
+    emailError.textContent = message;
+    emailError.hidden = !message;
+    emailField.setAttribute('aria-invalid', String(Boolean(message)));
+    return emailField.checkValidity();
+  }
+
+  emailField.addEventListener('invalid', validateEmail);
+  emailField.addEventListener('input', () => {
+    if (!emailError.hidden) validateEmail();
+  });
+
   document.querySelector('#prepare').addEventListener('click', () => {
     draft.value = 'Guten Tag Mauswerk AI,\n\nich interessiere mich für eine kostenfreie Erstberatung.\nBereich: '
       + document.querySelector('#topic').value
+      + '\nE-Mail: '
+      + emailField.value.trim()
       + '\n\nMein Vorhaben:\n'
       + document.querySelector('#message').value.trim();
     setContactStatus('Anfrage lokal vorbereitet. Es wurde nichts versendet.');
@@ -70,7 +94,7 @@ if (form) {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    if (isSubmitting || !form.reportValidity()) return;
+    if (isSubmitting || !validateEmail() || !form.reportValidity()) return;
 
     isSubmitting = true;
     submitButton.disabled = true;

@@ -10,13 +10,30 @@ function createHarness(fetchImpl, valid = true) {
   const listeners = new Map();
   const elements = {};
   const submitButton = { disabled: false };
+  const topic = { name: 'topic', value: 'Lokale KI' };
+  const email = {
+    name: 'email',
+    value: 'visitor@example.com',
+    validity: { valueMissing: false, typeMismatch: false, tooLong: false },
+    attributes: {},
+    addEventListener: (name, handler) => listeners.set(`email:${name}`, handler),
+    checkValidity() {
+      return !this.validity.valueMissing && !this.validity.typeMismatch && !this.validity.tooLong;
+    },
+    setAttribute(name, value) {
+      this.attributes[name] = value;
+    },
+  };
+  const message = { name: 'message', value: 'Bestehende Nachricht' };
+  const emailError = { hidden: true, textContent: '' };
   const form = {
     action: 'https://formspree.io/f/xgayorvl',
     method: 'post',
     resetCount: 0,
+    fields: { topic, email, message },
     addEventListener: (name, handler) => listeners.set(`form:${name}`, handler),
     querySelector: () => submitButton,
-    reportValidity: () => valid,
+    reportValidity: () => valid && email.checkValidity(),
     reset() {
       this.resetCount += 1;
     },
@@ -38,8 +55,6 @@ function createHarness(fetchImpl, valid = true) {
       if (name === 'role') this.role = value;
     },
   };
-  const topic = { value: 'Lokale KI' };
-  const message = { value: 'Bestehende Nachricht' };
   for (const [id, element] of Object.entries({
     menu,
     navigation: nav,
@@ -47,6 +62,8 @@ function createHarness(fetchImpl, valid = true) {
     contact: form,
     draft,
     'contact-status': status,
+    'contact-email': email,
+    'contact-email-error': emailError,
     prepare: {
       addEventListener: (name, handler) => listeners.set(`prepare:${name}`, handler),
     },
@@ -62,6 +79,9 @@ function createHarness(fetchImpl, valid = true) {
   class TestFormData {
     constructor(formElement) {
       this.form = formElement;
+      this.values = Object.fromEntries(
+        Object.entries(formElement.fields).map(([name, field]) => [name, field.value]),
+      );
     }
   }
 
@@ -78,7 +98,7 @@ function createHarness(fetchImpl, valid = true) {
     FormData: TestFormData,
   };
   vm.runInNewContext(source, context);
-  return { draft, form, listeners, message, status, submitButton, topic };
+  return { draft, email, emailError, form, listeners, message, status, submitButton, topic };
 }
 
 test('AJAX posts named form data and reports Formspree acceptance without claiming delivery', async () => {
@@ -94,6 +114,7 @@ test('AJAX posts named form data and reports Formspree acceptance without claimi
   assert.equal(request.options.method, 'POST');
   assert.equal(request.options.headers.Accept, 'application/json');
   assert.equal(request.options.body.form, harness.form);
+  assert.equal(request.options.body.values.email, 'visitor@example.com');
   assert.equal(harness.form.resetCount, 1);
   assert.equal(harness.status.role, 'status');
   assert.match(harness.status.textContent, /E-Mail-Zustellung ist damit nicht bestätigt/);
@@ -141,4 +162,38 @@ test('invalid form does not send anything to Formspree', async () => {
   await harness.listeners.get('form:submit')({ preventDefault() {} });
   assert.equal(harness.form.resetCount, 0);
   assert.equal(harness.submitButton.disabled, false);
+});
+
+test('missing email displays an accessible field error and blocks submission', async () => {
+  const harness = createHarness(async () => assert.fail('Unexpected request'));
+  harness.email.value = '';
+  harness.email.validity.valueMissing = true;
+
+  harness.listeners.get('email:invalid')();
+  await harness.listeners.get('form:submit')({ preventDefault() {} });
+
+  assert.equal(harness.emailError.hidden, false);
+  assert.equal(harness.emailError.textContent, 'Bitte geben Sie Ihre E-Mail-Adresse ein.');
+  assert.equal(harness.email.attributes['aria-invalid'], 'true');
+  assert.equal(harness.form.resetCount, 0);
+});
+
+test('malformed email displays an accessible field error and blocks submission', async () => {
+  const harness = createHarness(async () => assert.fail('Unexpected request'));
+  harness.email.value = 'not-an-email';
+  harness.email.validity.typeMismatch = true;
+
+  harness.listeners.get('email:invalid')();
+  await harness.listeners.get('form:submit')({ preventDefault() {} });
+
+  assert.equal(harness.emailError.hidden, false);
+  assert.equal(harness.emailError.textContent, 'Bitte geben Sie eine gültige E-Mail-Adresse ein.');
+  assert.equal(harness.email.attributes['aria-invalid'], 'true');
+  assert.equal(harness.form.resetCount, 0);
+
+  harness.email.value = 'visitor@example.com';
+  harness.email.validity.typeMismatch = false;
+  harness.listeners.get('email:input')();
+  assert.equal(harness.emailError.hidden, true);
+  assert.equal(harness.email.attributes['aria-invalid'], 'false');
 });
