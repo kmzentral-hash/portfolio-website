@@ -33,6 +33,13 @@ class ContactFormTests(unittest.TestCase):
         self.assertIsNotNone(self.parser.form)
         self.assertEqual(self.parser.form.get("action"), "https://formspree.io/f/xgayorvl")
         self.assertEqual(self.parser.form.get("method"), "POST")
+        email = self.parser.fields["contact-email"]
+        self.assertEqual(email.get("name"), "email")
+        self.assertEqual(email.get("type"), "email")
+        self.assertEqual(email.get("autocomplete"), "email")
+        self.assertIn("required", email)
+        self.assertEqual(self.html.count('name="email"'), 1)
+        self.assertIn('<label for="contact-email">', self.html)
         self.assertEqual(self.parser.fields["topic"].get("name"), "topic")
         self.assertEqual(self.parser.fields["message"].get("name"), "message")
 
@@ -45,7 +52,7 @@ class ContactFormTests(unittest.TestCase):
         self.assertIn("document.querySelector('#prepare').addEventListener('click'", self.script)
         self.assertIn("Anfrage lokal vorbereitet. Es wurde nichts versendet.", self.script)
         self.assertIn("Formspree hat die Anfrage angenommen. Die E-Mail-Zustellung ist damit nicht bestätigt.", self.script)
-        self.assertIn("Beim Absenden werden Projektbereich und Nachricht", self.html)
+        self.assertIn("Beim Absenden werden E-Mail-Adresse, Projektbereich und Nachricht", self.html)
 
 
 if __name__ == "__main__":

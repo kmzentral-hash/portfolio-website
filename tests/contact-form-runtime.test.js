@@ -6,7 +6,7 @@ const vm = require('node:vm');
 
 const source = fs.readFileSync(path.join(__dirname, '..', 'assets', 'main.js'), 'utf8');
 
-function createHarness(fetchImpl) {
+function createHarness(fetchImpl, valid = true) {
   const listeners = new Map();
   const elements = {};
   const submitButton = { disabled: false };
@@ -16,7 +16,7 @@ function createHarness(fetchImpl) {
     resetCount: 0,
     addEventListener: (name, handler) => listeners.set(`form:${name}`, handler),
     querySelector: () => submitButton,
-    reportValidity: () => true,
+    reportValidity: () => valid,
     reset() {
       this.resetCount += 1;
     },
@@ -134,4 +134,11 @@ test('network failures keep input and local draft preparation does not submit', 
   assert.equal(harness.form.resetCount, 0);
   assert.equal(harness.message.value, 'Bestehende Nachricht');
   assert.equal(harness.status.role, 'alert');
+});
+
+test('invalid form does not send anything to Formspree', async () => {
+  const harness = createHarness(async () => assert.fail('Unexpected request'), false);
+  await harness.listeners.get('form:submit')({ preventDefault() {} });
+  assert.equal(harness.form.resetCount, 0);
+  assert.equal(harness.submitButton.disabled, false);
 });
