@@ -7,10 +7,10 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 GITHUB = "https://github.com/kmzentral-hash/"
 PROJECTS = (
-    ("01", "1", "UpdatePilot AI", "UpdatePilot-AI", "v1.0.0-rc1"),
-    ("02", "2", "PerformancePilot AI", "PerformancePilot-AI", "v0.1.0 · Windows-Vorschau"),
-    ("03", "3", "BackupPilot AI", "BackupPilot-AI", "Quellcode · kein GitHub-Release"),
-    ("04", "5", "BelegFlow AI", "BelegFlow-AI", "v1.0.0-rc2"),
+    ("01", "1", "UpdatePilot AI", "UpdatePilot-AI", "v1.0.0-rc2"),
+    ("02", "2", "PerformancePilot AI", "PerformancePilot-AI", "v0.2.0 · Windows-Vorschau"),
+    ("03", "3", "BackupPilot AI", "BackupPilot-AI", "v0.2.4 · Vorschau"),
+    ("04", "5", "BelegFlow AI", "BelegFlow-AI", "v1.0.0-rc4"),
 )
 REPO_URLS = {GITHUB + repo for _, _, _, repo, _ in PROJECTS}
 
