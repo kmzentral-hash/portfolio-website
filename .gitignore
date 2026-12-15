@@ -6,3 +6,5 @@ web/dist/
 *.zip
 playwright-report/
 test-results/
+web/.mausorbit-runtime/
+!web/portable/site.zip

@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { gzipSync } from 'node:zlib'
 import { normalizePagePath } from '../src/page-path.mjs'
 
-const root = fileURLToPath(new URL('../dist/', import.meta.url))
+const defaultRoot = fileURLToPath(new URL('../dist/', import.meta.url))
 /** @type {{ slug: string, title: string }[]} */
 const services = JSON.parse(await readFile(new URL('../src/services.json', import.meta.url), 'utf8'))
 const serviceNames = new Map(services.map(service => [service.slug, service.title]))
@@ -99,8 +99,8 @@ export function formspreeTransport(send = fetch) {
   }
 }
 
-/** @param {{ port?: number, transport?: ContactTransport | null }} [options] */
-export async function startClassic({ port = 5173, transport = formspreeTransport() } = {}) {
+/** @param {{ port?: number, transport?: ContactTransport | null, contentRoot?: string }} [options] */
+export async function startClassic({ port = 5173, transport = formspreeTransport(), contentRoot: root = defaultRoot } = {}) {
   const html = await readFile(join(root, 'index.html'))
   const compressed = new Map()
   for (const name of await readdir(join(root, 'assets'))) {

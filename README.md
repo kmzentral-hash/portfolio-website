@@ -4,18 +4,21 @@
 
 Dieses Repository enthält die aktuelle MausOrbit-Webanwendung: eine 360°-Experience-Hall mit zugänglicher Textansicht und eine klassische Website mit Leistungen, Portfolio und Kontakt. React, TypeScript, Vite und Three.js/React Three Fiber. Das Portfolio verlinkt unter anderem [MausOrbit Education](https://github.com/kmzentral-hash/MausOrbit-Education).
 
-## Lokal starten
+## Schnellstart unter Windows
 
-Voraussetzung: Node.js 24 und npm.
+1. [Aktuelles ZIP herunterladen](https://github.com/kmzentral-hash/portfolio-website/archive/refs/heads/main.zip) und vollständig entpacken.
+2. Im entpackten Ordner **`web/start.bat` doppelklicken**. Die App startet im Standardbrowser. Kein npm, Git oder Administratorrecht nötig.
+3. Das Starter-Fenster offen lassen, solange die lokale Website laufen soll. Ein belegter Standardport wird automatisch umgangen.
 
-```sh
-cd web
-npm ci
-npm run build
-npm start
-```
+Wenn keine passende Node.js-Laufzeit vorhanden ist, lädt der Starter einmalig die offizielle portable Windows-Laufzeit mit fest hinterlegter SHA-256-Prüfsumme. Danach funktioniert der Start offline. Startdateien werden vor der Nutzung geprüft; fehlende oder beschädigte Website-Dateien werden aus einem verifizierten Bundle wiederhergestellt. Das Laufzeitprotokoll liegt in `web/.mausorbit-runtime/bootstrap.log`.
 
-Der lokale Server nennt seine Adresse im Terminal. Mit `npm run dev` startet der Entwicklungsserver. `npm run lint` prüft den Code. Für die Browser-Suite zunächst `npx playwright install` in `web/`, dann `npm test`.
+Der Starter prüft höchstens täglich auf einen neueren Website-Build. **`web\start.bat -Update`** lädt einen gemeldeten Build nach ausdrücklichem Aufruf, prüft ZIP und Einzeldateien und aktiviert ihn erst nach lokalem HTTP-Test. Frühere Builds bleiben erhalten; Quellcode, Starter und Systemeinstellungen werden nicht überschrieben. **`-Offline`** unterbindet Netz-Zugriffe des Starters; **`-CheckOnly`** prüft ohne Browserstart.
+
+Für Entwicklung: Node.js 24 und npm, dann in `web/` `npm ci`, `npm run build` und `npm start`. `npm run dev` startet Vite. Für die Browser-Suite zunächst `npx playwright install`, dann `npm test`.
+
+Windows-Sicherheitsrichtlinien bleiben unverändert. Wenn die Organisation PowerShell-Skripte blockiert, wird die Sperre nicht umgangen.
+
+Für einen neuen kompatiblen Starter-Build nach dem Vite-Build in `web/` `python portable/pack.py <höhere-zehnstellige-buildnummer>` ausführen (Python 3.12+). `portable/site.zip` und `portable/bundle.json` gemeinsam einchecken. Änderungen, die gleichzeitig einen neuen lokalen Server erfordern, als neues GitHub-ZIP verteilen und nicht als isoliertes Bundle-Update.
 
 ## Hosting
 
