@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "360-webseiten",
+    "title": "360° Webseiten",
+    "summary": "Ihre Besucher finden Preise, Öffnungszeiten oder Kontaktwege auf vertrauten Seiten. Wer mehr Zeit mitbringt, kann Ihre Räume, Themen oder Angebote zusätzlich aus einer frei drehbaren Perspektive erkunden.",
+    "description": "Eine räumliche Ansicht lohnt sich, wenn Besucher beim Lesen regelmäßig eine Frage stellen, die ein Blick in den Raum besser beantwortet. Das kann das Platzangebot, die Atmosphäre oder die Anordnung von Angeboten sein.",
+    "heading": "Eine Website mit einem Raum zum Entdecken",
+    "audience": "Unternehmenspräsentationen, Agenturen, Hotels und Bildungseinrichtungen.",
+    "features": [
+      "Individuelle Raumgestaltung",
+      "Interaktive Themenflächen und Medienanzeige",
+      "Responsive klassische Ansicht",
+      "Gemeinsame Inhaltsstruktur für beide Ansichten"
+    ],
+    "example": "Stellen Sie sich ein Hotel vor: Auf der Website prüfen Gäste zuerst Ausstattung und Lage. Im räumlichen Teil schauen sie sich den Frühstücksbereich an und wechseln von dort direkt zu den Zimmerinformationen.",
+    "inputs": "Ein Link zur bestehenden Website, Fotos und eine Liste der wichtigsten Inhalte reichen für die erste Einschätzung. Gemeinsam wählen wir eine Station aus, an der der räumliche Einstieg einen konkreten Besucherschritt erleichtert.",
+    "technical": "Ein Panorama zeigt einen fotografierten Ort aus einem festen Standpunkt. Für frei gestaltbare Räume kann eine modellierte Szene sinnvoll sein. Wir besprechen, welche Inhalte in beiden Ansichten gebraucht werden und wie sie auf dem Smartphone erreichbar bleiben.",
+    "prompt": "Welche Information sollen Besucher finden und welcher Teil Ihres Angebots lässt sich besser räumlich zeigen?",
+    "question": "Kann ich mit nur einem Bereich starten?",
+    "answer": "Ja. Ein einzelner Raum oder ein Thema eignet sich als Einstieg. Daraus lässt sich ableiten, welche weiteren Teile Besucher tatsächlich gebrauchen können.",
+    "cta": "360° Website besprechen"
+  },
+  {
+    "slug": "rundgaenge",
+    "title": "Virtuelle Rundgänge",
+    "summary": "Ein virtueller Rundgang verbindet einzelne Rundumaufnahmen. Besucher wechseln zwischen Stationen und erkennen beispielsweise, wo der Eingang liegt, wie Räume zusammenhängen oder was sie vor Ort erwartet.",
+    "description": "Ein Rundgang ist besonders hilfreich, wenn Leute vorab ihren Besuch planen. Er eignet sich auch für Orte mit mehreren Eingängen oder Abläufen, die bei der ersten Ankunft schwer zu überblicken sind.",
+    "heading": "Zeigen Sie Besuchern den Weg, bevor sie ankommen",
+    "audience": "Immobilien, Praxen, Hotels, Museen und Veranstaltungsorte.",
+    "features": [
+      "Panorama-Navigation",
+      "Informationspunkte",
+      "Übersicht und Orientierung",
+      "Integration in bestehende Webseiten"
+    ],
+    "example": "Eine Praxis könnte den Weg von der Eingangstür bis zum Empfang zeigen. Hinweise an den Stationen helfen dabei, Aufzug, Wartebereich oder barrierearmen Zugang einzuordnen. Das schafft Orientierung bei einem ersten Besuch.",
+    "inputs": "Für die Anfrage sind ein Grundriss oder ein paar Handyfotos hilfreich. Nennen Sie die Orte, an denen Besucher typischerweise eine Frage haben. Ob neue Aufnahmen benötigt werden, klären wir anhand des vorhandenen Materials.",
+    "technical": "Wir planen sinnvolle Aufnahmepunkte, kurze Übergänge und verständlich beschriftete Infopunkte. Für die Einbindung prüfen wir Ladegröße, mobile Bedienung und einen textlichen Wegweiser für wesentliche Informationen.",
+    "prompt": "Um welchen Ort geht es und welche zwei oder drei Stationen sollen Besucher leicht finden?",
+    "question": "Kann ich vorhandene Rundumfotos verwenden?",
+    "answer": "Wir prüfen Auflösung, Dateiformat und Übergänge zwischen den Aufnahmen. Wenn einzelne Blickpunkte fehlen, kann eine gezielte Ergänzung genügen.",
+    "cta": "Rundgang planen"
+  },
+  {
+    "slug": "showrooms",
+    "title": "360° Showrooms",
+    "summary": "Ein digitaler Showroom verbindet Ihre Kollektionen mit einem begehbaren oder frei erkundbaren Aufbau. Besucher finden Produkte im Zusammenhang und können sich Details ansehen, bevor sie Beratung anfragen.",
+    "description": "Ein Showroom passt, wenn die Anordnung oder Kombination Ihrer Produkte Teil der Beratung ist. Er gibt Menschen einen Einstieg, die ein Sortiment erst verstehen wollen, bevor sie einzelne Artikel vergleichen.",
+    "heading": "Eine Ausstellung, die online zur Beratung führt",
+    "audience": "Möbelhäuser, Hersteller, Händler und Messeaussteller.",
+    "features": [
+      "Thematische Ausstellungsbereiche",
+      "Produktkarten und Medien",
+      "Anfragewege",
+      "Erweiterbare Ausstellung"
+    ],
+    "example": "Ein Einrichtungshaus könnte drei Wohnstile präsentieren. Ein Klick auf eine Leuchte öffnet Maße und Material, und die passende Beratungsanfrage nimmt den Produktbezug mit.",
+    "inputs": "Für den Einstieg genügt eine kleine Produktauswahl mit Bildern und Beschreibungen. Hilfreich sind außerdem die Fragen, die Ihr Vertrieb oft beantwortet, und der gewünschte Weg zur Anfrage.",
+    "technical": "Wir klären die Ausstellungsstruktur, Produktkarten und den Pflegeaufwand. Welche Daten aus einem Katalog übernommen werden können, hängt von den vorhandenen Formaten und der Aktualisierungshäufigkeit ab.",
+    "prompt": "Welche Kollektion möchten Sie vorstellen und woran soll Ihr Team eine konkrete Anfrage erkennen?",
+    "question": "Funktioniert das auch mit einem wechselnden Sortiment?",
+    "answer": "Ja, wenn die Pflege von Anfang an eingeplant wird. Wir besprechen, welche Angaben Ihr Team selbst ändern soll und wie häufig Inhalte aktualisiert werden.",
+    "cta": "Showroom besprechen"
+  },
+  {
+    "slug": "produkte",
+    "title": "Interaktive 3D-Produkte",
+    "summary": "Besucher können ein Produkt im Browser drehen, vergrößern und markierte Details öffnen. Das hilft besonders, wenn Anschlüsse, Oberflächen oder Bedienelemente auf Fotos schwer zu erkennen sind.",
+    "description": "Der Aufwand lohnt sich vor allem bei Artikeln, deren Form, Anschlüsse oder bewegliche Teile bei der Auswahl eine Rolle spielen. Wir können mit einem Produkt beginnen und prüfen, welche Blickwinkel den größten Nutzen haben.",
+    "heading": "Zeigen Sie Produktdetails aus jedem relevanten Blickwinkel",
+    "audience": "Möbel, technische Geräte, Designobjekte und Zubehör.",
+    "features": [
+      "Drehen und Zoomen",
+      "Beschriftete Details",
+      "Optimierte 3D-Modelle",
+      "Alternative Produktbilder"
+    ],
+    "example": "Ein Gerätehersteller kann die Rückseite mit Anschlüssen und die Vorderseite mit Bedienelementen zeigen. Interessierte öffnen genau die Erklärung, die sie für ihre Einbau- oder Kaufentscheidung brauchen.",
+    "inputs": "Schicken Sie einen Produktlink, Fotos oder Angaben zu vorhandenen Konstruktionsdateien. Nennen Sie die Merkmale, zu denen Kunden im Verkaufsgespräch am häufigsten nachfragen.",
+    "technical": "Für den Browser wird ein vorhandenes 3D-Modell bei Bedarf vereinfacht, damit es schneller lädt. Wir prüfen die Darstellung auf kleineren Geräten und planen Produktbilder und Text als zusätzlichen Zugang zu wichtigen Informationen.",
+    "prompt": "Welches Produkt sollen Besucher genauer ansehen und welches Detail geht auf den jetzigen Fotos unter?",
+    "question": "Brauche ich bereits ein fertiges 3D-Modell?",
+    "answer": "Ein geeignetes Modell erleichtert den Einstieg. Je nach Produkt lässt sich aus Fotos, Maßen und Zeichnungen eine Darstellung erstellen. Aufwand und Detailgrad stimmen wir gemeinsam ab.",
+    "cta": "3D-Produktansicht anfragen"
+  },
+  {
+    "slug": "animationen",
+    "title": "3D-Animationen",
+    "summary": "Eine 3D-Animation macht sichtbar, wie sich Teile bewegen, in welcher Reihenfolge etwas montiert wird oder wie ein Mechanismus im Gehäuse funktioniert.",
+    "description": "Animationen helfen, wenn ein technischer Ablauf zu schnell, zu klein oder verdeckt abläuft, um ihn einfach abzufilmen. Auch für wiederkehrende Schulungsfragen kann eine kurze visuelle Erklärung sinnvoll sein.",
+    "heading": "Erklären Sie einen Ablauf, den Fotos schwer zeigen",
+    "audience": "Produktvorstellungen, Schulungen und technische Erklärungen.",
+    "features": [
+      "Storyboard und Szenenplanung",
+      "Materialien und Beleuchtung",
+      "Bewegungsabläufe",
+      "Video- oder Webausgabe nach Vereinbarung"
+    ],
+    "example": "Für eine Montageanleitung könnte die Animation die Teile einzeln zeigen und dann Schritt für Schritt zusammenführen. Beschriftungen heben die Handgriffe hervor, die in der Praxis am leichtesten übersehen werden.",
+    "inputs": "Bringen Sie eine Skizze, eine Anleitung oder ein Beispielvideo mit und nennen Sie das Publikum. Ein Ablauf, den Sie in wenigen Sätzen beschreiben können, ist ein guter Ausgangspunkt für die Bildfolge.",
+    "technical": "Wir stimmen zuerst ein Storyboard ab, also die Reihenfolge der Bilder und der erklärenden Schritte. Ausgabeformat, Länge, Untertitel und mögliche Versionen für Website, Schulung oder Messe richten sich nach dem Einsatz.",
+    "prompt": "Welchen Vorgang sollen Ihre Zuschauer verstehen und wo soll die Animation zu sehen sein?",
+    "question": "Kann dieselbe Animation auf der Webseite und am Messestand laufen?",
+    "answer": "Das lässt sich einplanen. Beispielsweise kann die Messefassung mit kurzen Texten ohne Ton verständlich sein, während die Webfassung eine andere Länge oder ein anderes Bildformat erhält.",
+    "cta": "Animation besprechen"
+  },
+  {
+    "slug": "konfiguratoren",
+    "title": "3D-Konfiguratoren",
+    "summary": "Ein Konfigurator zeigt Farben, Materialien oder Bauteile direkt am Produkt. Käufer können Möglichkeiten ausprobieren und eine konkrete Auswahl zur Beratung übergeben.",
+    "description": "Ein Konfigurator ist besonders nützlich, wenn Kunden viele abhängige Entscheidungen treffen. Er macht sichtbar, welche Auswahl bereits getroffen wurde und welche Möglichkeiten dazu passen.",
+    "heading": "Lassen Sie Kunden passende Varianten selbst zusammenstellen",
+    "audience": "Möbel, individualisierbare Produkte und modulare Systeme.",
+    "features": [
+      "Farb- und Materialauswahl",
+      "Variantenregeln",
+      "Interaktive Vorschau",
+      "Zusammenfassung für Anfragen"
+    ],
+    "example": "Bei einem modularen Regal wählen Interessierte Breite, Oberfläche und passende Ergänzungen. Die Vorschau zeigt die Auswahl, während vorab vereinbarte Kombinationsregeln für Klarheit sorgen.",
+    "inputs": "Beginnen Sie mit einer Produktfamilie, einer Liste der Optionen und gegebenenfalls Beispielen für unzulässige Kombinationen. Bilder, Muster oder 3D-Daten helfen bei der Aufwandseinschätzung.",
+    "technical": "Visualisierung und Produktregeln werden getrennt geplant. So lässt sich klären, wie Ihr Team Varianten pflegt, ob Preise angezeigt werden und welche Auswahl in einer Anfrage oder angebundenen Anwendung ankommt.",
+    "prompt": "Welche Optionen ändern Ihre Kunden am häufigsten und was soll nach der Auswahl passieren?",
+    "question": "Müssen Preise sofort berechnet werden?",
+    "answer": "Eine Auswahlliste für die Angebotsanfrage kann als erste Version ausreichen. Für direkte Preise prüfen wir, ob Ihre Preisregeln eindeutig gepflegt werden können.",
+    "cta": "Konfigurator besprechen"
+  },
+  {
+    "slug": "webentwicklung",
+    "title": "Webentwicklung",
+    "summary": "Wir planen Ihre Seiten aus Sicht der Menschen, die Sie erreichen wollen. Leistungen, Beispiele und Kontaktwege bekommen klare Plätze, damit auch Erstbesucher auf dem Handy weiterkommen.",
+    "description": "Eine Überarbeitung kann sinnvoll sein, wenn Kunden häufig nach Leistungen fragen, die schon auf Ihrer Seite stehen. Auch unübersichtliche Anfragen oder häufige Rückfragen zeigen, welche Inhalte einen besseren Platz brauchen.",
+    "heading": "Eine Website, auf der Kunden schnell finden, was sie brauchen",
+    "audience": "Dienstleister, kleine Unternehmen, Praxen und Selbstständige.",
+    "features": [
+      "Individuelles Design",
+      "Mobile Optimierung",
+      "Technische SEO-Grundlagen",
+      "Kontakt und Inhaltsstruktur"
+    ],
+    "example": "Eine Beratungsfirma könnte ihre Leistungen nach Kundenfragen strukturieren und auf jeder Detailseite erklären, welcher nächste Schritt sinnvoll ist. Eine passende Anfrage führt das gewählte Thema bereits mit.",
+    "inputs": "Für den Start reichen Ihre wichtigsten Angebote, die Zielgruppe und ein vorhandener Link oder Entwurf. Wir klären gemeinsam, welche Inhalte übernommen, gekürzt oder ergänzt werden sollen.",
+    "technical": "Wir besprechen Seitenstruktur, Ladezeiten, Zugänglichkeit und technische Grundlagen für Suchmaschinen. Wenn Sie Texte selbst pflegen möchten, klären wir die Redaktion und Übergabe frühzeitig.",
+    "prompt": "Welche Aufgabe soll Ihre neue Website für Kunden leichter machen? Ein Link zur bisherigen Seite ist willkommen.",
+    "question": "Kann ich Inhalte aus meiner bestehenden Website übernehmen?",
+    "answer": "Ja. Wir prüfen die Seiten, Bilder und Adressen. Wenn Inhalte umziehen, können wir passende Weiterleitungen und eine sinnvolle neue Struktur einplanen.",
+    "cta": "Website-Projekt besprechen"
+  },
+  {
+    "slug": "app-entwicklung",
+    "title": "App-Entwicklung",
+    "summary": "Wir entwickeln Apps für Abläufe, die im Alltag Zeit und Aufmerksamkeit kosten. Der Einstieg kann ein internes Werkzeug oder ein Portal sein, das Daten an einem Ort zusammenführt.",
+    "description": "Eine App lohnt sich, wenn ein Ablauf häufig vorkommt und mehrere Personen dieselben Informationen benötigen. Ein klar umrissener Vorgang lässt sich besser erproben und bewerten als eine große Sammlung gewünschter Funktionen.",
+    "heading": "Eine Anwendung, die einen konkreten Arbeitsschritt erleichtert",
+    "audience": "Interne Organisation, Kundenportale und Dokumentenprozesse.",
+    "features": [
+      "Anforderungsanalyse",
+      "Modulare Benutzeroberfläche",
+      "Datenhaltung und Schnittstellen",
+      "Tests und Dokumentation"
+    ],
+    "example": "Ein Serviceteam könnte Anfragen, Zuständigkeiten und Rückmeldungen in einer gemeinsamen Übersicht pflegen. So lässt sich für jeden Vorgang sehen, wer daran arbeitet und was als Nächstes ansteht.",
+    "inputs": "Beschreiben Sie einen typischen Ablauf und zeigen Sie bei Bedarf eine anonymisierte Vorlage. Besonders hilfreich sind die beteiligten Rollen und der Schritt, an dem heute Zeit verloren geht.",
+    "technical": "Wir klären, wo die App betrieben wird, wer welche Daten sehen und bearbeiten darf und welche Systeme angebunden werden. Für die erste Version wählen wir einen vollständigen Ablauf mit überprüfbarem Ergebnis.",
+    "prompt": "Welcher Handgriff wiederholt sich in Ihrem Team und woran würden Sie eine Verbesserung erkennen?",
+    "question": "Brauche ich eine App im App Store?",
+    "answer": "Viele Aufgaben lassen sich mit einer Web-App im Browser abdecken. Eine Installation prüfen wir, wenn etwa Gerätefunktionen, Arbeit ohne Internet oder ein bestimmter Verteilweg wichtig sind.",
+    "cta": "App-Idee besprechen"
+  },
+  {
+    "slug": "ki-loesungen",
+    "title": "KI-Lösungen",
+    "summary": "Wir suchen gemeinsam einen Arbeitsschritt, bei dem KI sinnvoll unterstützt. Ein erster Versuch kann zeigen, ob eine Suche, eine Zusammenfassung oder ein Entwurf im Alltag hilft.",
+    "description": "Ein guter Einstieg sind Aufgaben mit wiederkehrenden Fragen und klaren Qualitätskriterien. Für sensible Inhalte oder Entscheidungen klären wir vorab, welche Daten eingesetzt werden dürfen und wer Ergebnisse prüft.",
+    "heading": "KI für Aufgaben, bei denen Ihr Team Ergebnisse prüfen kann",
+    "audience": "Dokumentensuche, Wissensassistenten und interne Prozessunterstützung.",
+    "features": [
+      "Machbarkeitsprüfung",
+      "Lokale Modelle nach Hardwarebedarf",
+      "Dokumentensuche mit Quellen",
+      "Menschliche Freigabe und Qualitätsprüfung"
+    ],
+    "example": "Ein Team könnte Fragen zu internen Handbüchern stellen. Die Anwendung zeigt passende Textstellen, damit Mitarbeitende die Antwort mit der Quelle abgleichen können. Schwierige Fälle bleiben bei einer zuständigen Person.",
+    "inputs": "Beginnen Sie mit einem konkreten Anwendungsfall, typischen Fragen und freigegebenen Beispielunterlagen. Wir besprechen, wie ein gutes Ergebnis aussieht und welche Fehler tolerierbar wären.",
+    "technical": "Wir prüfen Datenzugriff, Modellwahl und menschliche Kontrolle. Ein lokales Modell läuft auf eigener Infrastruktur. Ob es den gewünschten Qualitäts- und Geschwindigkeitsanspruch erfüllt, hängt von der Aufgabe und Hardware ab.",
+    "prompt": "Welche Aufgabe soll die KI erleichtern und wie prüft Ihr Team heute, ob das Ergebnis stimmt?",
+    "question": "Kann die Lösung innerhalb unserer eigenen Infrastruktur laufen?",
+    "answer": "Das ist eine mögliche Betriebsform. Dafür klären wir Hardware, Zugriffsrechte, Datenflüsse und die Qualität bei Ihren konkreten Aufgaben.",
+    "cta": "KI-Anwendungsfall besprechen"
+  },
+  {
+    "slug": "erlebniswelten",
+    "title": "Virtuelle Erlebniswelten",
+    "summary": "Eine virtuelle Erlebniswelt macht Themen räumlich erfahrbar. Besucher können sich entlang einer Geschichte bewegen, Medien öffnen oder eine Aufgabe an mehreren Stationen erkunden.",
+    "description": "Eine Erlebniswelt passt, wenn Besucher sich ein Thema durch Erkundung oder Entscheidungen erschließen sollen. Der Raum gibt Themen, Medien und Aufgaben eine erkennbare Reihenfolge oder Struktur.",
+    "heading": "Geben Sie Ihrer Geschichte einen Raum zum Entdecken",
+    "audience": "Kultur, Bildung, Markenkommunikation und virtuelle Ausstellungen.",
+    "features": [
+      "Raum- und Erlebnisdesign",
+      "Interaktive Medienflächen",
+      "Orientierung und Navigation",
+      "Gerätegerechte Darstellung"
+    ],
+    "example": "Ein Museum könnte eine Themenwelt mit kurzen Hörstationen, Objekten und Entscheidungspunkten gestalten. Besucher wählen ihren Weg, während eine Übersicht zurück zu wichtigen Inhalten führt.",
+    "inputs": "Eine kurze Beschreibung des Themas, der Zielgruppe und vorhandener Medien reicht zum Einstieg. Wir wählen eine Szene oder Station aus, mit der wir das Erlebnis im Kleinen prüfen können.",
+    "technical": "Wir planen Interaktion, Orientierung und Medienzugang passend zum Publikum und zu den Geräten. In der Konzeptphase klären wir, welche Inhalte parallel über Text, Bilder oder eine Übersicht zugänglich sein sollen.",
+    "prompt": "Welche Geschichte möchten Sie erzählen und was sollen Menschen nach der Erkundung mitnehmen?",
+    "question": "Kann eine Erlebniswelt eine Veranstaltung begleiten?",
+    "answer": "Ja, wenn die Inhalte zum Anlass und zur Besuchsdauer passen. Wir können Einstieg, Stationen und anschließende Vertiefung passend zum Publikum konzipieren.",
+    "cta": "Erlebniswelt besprechen"
+  }
+]

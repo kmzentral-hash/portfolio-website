@@ -1,0 +1,17 @@
+{
+    "name":  "MausOrbit",
+    "domain":  "mausorbitde.netlify.app",
+    "website":  "https://mausorbitde.netlify.app",
+    "version":  "0.1.0",
+    "design":  "Bright Future",
+    "slogan":  "Digitale Welten, die man erleben kann.",
+    "productSlogan":  "Webseiten, die man betreten kann.",
+    "description":  "Begehbare Webseiten. Virtuelle Rundgaenge. Interaktive 3D-Produkte. Intelligente Anwendungen.",
+    "promise":  [
+                    "Maximal flexibel.",
+                    "Maximal kosteneffizient.",
+                    "Maximal kundenorientiert."
+                ],
+    "technology":  "Dank innovativer Open-Source-Technologien.",
+    "logo":  "/branding/mausorbit-logo.png"
+}

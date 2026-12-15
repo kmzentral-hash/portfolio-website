@@ -1,0 +1,171 @@
+{
+  "baseline": "Bright Future V4.1",
+  "release": "MausOrbit Classic v1.0.0",
+  "goal": "Vollständig funktionsfähige, professionelle Classic-Webseite mit anschließendem lokalem Update. Die echte 3D Experience Hall wird separat entwickelt.",
+  "phases": [
+    {
+      "title": "Design und Inhalte",
+      "tasks": [
+        {
+          "id": 1,
+          "text": "Header und Mega-Menü final optimieren",
+          "done": true
+        },
+        {
+          "id": 2,
+          "text": "Startseite visuell perfektionieren",
+          "done": true
+        },
+        {
+          "id": 3,
+          "text": "Alle zehn Leistungsseiten vervollständigen",
+          "done": true
+        },
+        {
+          "id": 4,
+          "text": "Hochwertige Visualisierungen integrieren",
+          "done": true
+        },
+        {
+          "id": 5,
+          "text": "Angebote, Preise und Paketvergleich fertigstellen",
+          "done": true
+        },
+        {
+          "id": 6,
+          "text": "Portfolio mit Projektpräsentationen erstellen",
+          "done": true
+        },
+        {
+          "id": 7,
+          "text": "Über uns und Unternehmensphilosophie optimieren",
+          "done": true
+        },
+        {
+          "id": 8,
+          "text": "FAQ-Bereich implementieren",
+          "done": true
+        }
+      ]
+    },
+    {
+      "title": "Funktionalität",
+      "tasks": [
+        {
+          "id": 9,
+          "text": "Interaktiven Projektanfrage-Assistenten erstellen",
+          "done": true
+        },
+        {
+          "id": 10,
+          "text": "Kontaktformular mit E-Mail-Versand integrieren",
+          "done": true
+        },
+        {
+          "id": 11,
+          "text": "Navigation und sämtliche Links überprüfen",
+          "done": true
+        },
+        {
+          "id": 12,
+          "text": "Impressum, Datenschutz und AGB vorbereiten",
+          "done": true
+        },
+        {
+          "id": 13,
+          "text": "SEO, Metadaten, Favicon und Sitemap erstellen",
+          "done": true
+        }
+      ]
+    },
+    {
+      "title": "Qualitätssicherung",
+      "tasks": [
+        {
+          "id": 14,
+          "text": "Responsive Design auf allen Bildschirmgrößen testen",
+          "done": true
+        },
+        {
+          "id": 15,
+          "text": "Barrierefreiheit und Tastaturbedienung prüfen",
+          "done": true
+        },
+        {
+          "id": 16,
+          "text": "Performance und Ladezeiten optimieren",
+          "done": true
+        },
+        {
+          "id": 17,
+          "text": "Sicherheits- und Lizenzprüfung durchführen",
+          "done": true
+        },
+        {
+          "id": 18,
+          "text": "Automatisierte Browsertests ausführen",
+          "done": true
+        },
+        {
+          "id": 19,
+          "text": "Fehler beheben und finalen Regressionstest durchführen",
+          "done": true
+        }
+      ]
+    },
+    {
+      "title": "Lokales Update",
+      "tasks": [
+        {
+          "id": 20,
+          "text": "Finalen Quellcode in React-Architektur integrieren",
+          "done": true
+        },
+        {
+          "id": 21,
+          "text": "Vollständiges ZIP-Release erstellen",
+          "done": true
+        },
+        {
+          "id": 22,
+          "text": "Bestehendes lokales Projekt sichern",
+          "done": true
+        },
+        {
+          "id": 23,
+          "text": "Neue Version lokal integrieren",
+          "done": true
+        },
+        {
+          "id": 24,
+          "text": "Start-, Build- und Test-Skripte überprüfen",
+          "done": true
+        },
+        {
+          "id": 25,
+          "text": "Lokale Webseite starten und Abnahmetest durchführen",
+          "done": true
+        },
+        {
+          "id": 26,
+          "text": "Projektstatus, README und Changelog aktualisieren",
+          "done": true
+        },
+        {
+          "id": 27,
+          "text": "Lokalen Git-Commit erstellen",
+          "done": true
+        }
+      ]
+    }
+  ],
+  "workflow": [
+    "Aufgaben eigenständig in der vorgegebenen Reihenfolge bearbeiten.",
+    "Zusammenhängende Updates statt unnötiger Einzelpatches erstellen.",
+    "Fehler selbstständig analysieren und korrigieren.",
+    "Nur tatsächlich geprüfte Aufgaben als abgeschlossen markieren.",
+    "Lokales Update erst nach Fertigstellung und Qualitätssicherung."
+  ],
+  "projectFolder": "C:\\Users\\kmzen\\Documents\\Projektordner\\MausOrbit",
+  "requirements": "Vorläufige Richtpreise, Bild-/Modellnachweise, Formspree-Versand (xvkrkban) und vollständige Entwürfe für Impressum (§ 5 DDG), Datenschutz (Art. 13 DSGVO) und AGB (§ 305 BGB) sind integriert. Vor Suchmaschinen-Freigabe (Entfernen von noindex in web/index.html) noch die [Platzhalter]-Anbieterdaten ausfüllen."
+}

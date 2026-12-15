@@ -1,2 +1,4 @@
-STUDIO M360° Website
-Keine Drittanbieter-Laufzeitbibliotheken.
+MausOrbit (Kevin Maus)
+Eigener, aktueller Web-Quellcode: MIT (LICENSE).
+Markenmaterialien und Drittanbieter-Inhalte: siehe THIRD_PARTY_LICENSES.md und docs/ASSET_REGISTER.json.
+Der frühere, Apache-2.0-lizenzierte Portfolio-Stand bleibt in der Git-Historie; historische Lizenz und NOTICE liegen unter licenses/.

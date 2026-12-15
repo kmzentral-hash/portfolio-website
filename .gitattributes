@@ -1,0 +1,8 @@
+* text=auto eol=lf
+web/public/** -text
+*.ico binary
+*.glb binary
+*.hdr binary
+*.mp3 binary
+*.webp binary
+licenses/** -text

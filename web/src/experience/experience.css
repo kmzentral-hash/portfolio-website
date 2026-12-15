@@ -1,0 +1,632 @@
+.hall-page { background: var(--light); padding-block: 1rem 5.5rem; }
+.hall-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: .75rem; margin-bottom: .75rem; }
+.hall-intro h1 { font-size: clamp(1.85rem, 3.6vw, 2.75rem); margin-bottom: .2rem; }
+.hall-intro p { margin: 0; }
+.hall-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(15rem, 1fr); align-items: start; gap: 1rem; }
+.hall-scene { min-width: 0; position: relative; }
+
+.hall-brand-bar {
+  position: absolute;
+  top: .9rem;
+  left: .9rem;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.hall-brand-logo {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: .48rem;
+  padding: .34rem .85rem .34rem .42rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 140, 255, 0.24);
+  color: var(--navy);
+  font: inherit;
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(10, 32, 58, 0.16);
+}
+
+.hall-brand-logo img {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.hall-brand-logo strong {
+  color: var(--blue);
+}
+
+.hall-brand-logo:hover {
+  background: #ffffff;
+  border-color: var(--blue);
+}
+
+.hall-brand-link {
+  display: inline-flex;
+  align-items: center;
+  padding: .5rem .95rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 140, 255, 0.24);
+  color: var(--navy);
+  font-size: .88rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(10, 32, 58, 0.16);
+}
+
+.hall-brand-link:hover {
+  background: #ffffff;
+  border-color: var(--blue);
+}
+
+/* Interactive 3D panel action button & overlay (works in normal 3D & 360° Fullscreen) */
+.hall-panel-action {
+  position: absolute;
+  top: .9rem;
+  right: .9rem;
+  z-index: 30;
+}
+
+.hall-panel-action-btn {
+  appearance: none;
+  border: 1px solid rgba(0, 217, 255, 0.55);
+  background: rgba(10, 32, 58, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #ffffff;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  padding: .55rem 1.05rem;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(5, 22, 43, 0.28), 0 0 0 1px rgba(0, 217, 255, 0.2);
+  transition: background-color 140ms ease, transform 140ms ease, box-shadow 140ms ease;
+}
+
+.hall-panel-action-btn:hover {
+  background: rgba(0, 122, 230, 0.92);
+  transform: translateY(-1px);
+}
+
+.hall-panel-action-btn[aria-pressed="true"] {
+  background: #ffffff;
+  color: var(--navy);
+  border-color: rgba(23, 45, 69, 0.25);
+}
+
+/* In-Panel Interactive Screen: renders directly inside the exact 3D panel screen bounds (no floating popup!) */
+.hall-inpanel-screen {
+  position: absolute;
+  z-index: 35;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #05162b 0%, #0c294b 58%, #16385b 100%);
+  border: 2px solid rgba(56, 238, 255, 0.55);
+  box-shadow: inset 0 0 36px rgba(0, 217, 255, 0.14);
+  color: #eef8ff;
+  overflow: hidden;
+  font-size: .9rem;
+  line-height: 1.48;
+  box-sizing: border-box;
+}
+
+.hall-inpanel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .65rem 1.15rem;
+  border-bottom: 1px solid rgba(0, 217, 255, 0.28);
+  background: rgba(5, 22, 43, 0.65);
+  flex-shrink: 0;
+}
+
+.hall-inpanel-eyebrow {
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  color: #7ee2ff;
+}
+
+.hall-inpanel-close {
+  appearance: none;
+  border: 1px solid rgba(56, 238, 255, 0.5);
+  background: rgba(0, 217, 255, 0.14);
+  color: #ffffff;
+  font: inherit;
+  font-size: .8rem;
+  font-weight: 600;
+  padding: .34rem .8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hall-inpanel-close:hover {
+  background: rgba(0, 217, 255, 0.28);
+}
+
+.hall-inpanel-body {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 1rem 1.35rem 1.25rem;
+  scrollbar-color: rgba(0, 217, 255, 0.45) rgba(5, 22, 43, 0.3);
+}
+
+.hall-inpanel-body .hall-content {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #eef8ff;
+  padding: 0;
+  margin: 0;
+}
+
+.hall-inpanel-body h2 {
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 .4rem;
+}
+
+.hall-inpanel-body h3 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: .2rem 0 .5rem;
+}
+
+.hall-inpanel-body p,
+.hall-inpanel-body li {
+  color: #dcefff;
+  font-size: .9rem;
+  margin: .25rem 0 .5rem;
+}
+
+.hall-inpanel-body .eyebrow,
+.hall-inpanel-body .contact-form .eyebrow {
+  color: #a8ecff;
+  font-size: .78rem;
+  margin-bottom: .15rem;
+}
+
+.hall-inpanel-body a {
+  color: #9ef0ff;
+}
+
+.hall-inpanel-body .content-detail {
+  border-top: 1px solid rgba(0, 217, 255, 0.22);
+  margin-top: .55rem;
+}
+
+.hall-inpanel-body .content-detail summary {
+  color: #ffffff;
+  font-weight: 500;
+  min-height: 2.3rem;
+}
+
+.hall-inpanel-body .illustration {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
+  padding: .4rem;
+  max-height: 11rem;
+  object-fit: contain;
+}
+
+.hall-inpanel-body .contact-form {
+  display: grid;
+  gap: .55rem;
+  max-width: 100%;
+  background: transparent;
+}
+
+.hall-inpanel-body .contact-form label {
+  color: #ffffff;
+  font-size: .85rem;
+  margin: 0;
+}
+
+.hall-inpanel-body .contact-form select,
+.hall-inpanel-body .contact-form input,
+.hall-inpanel-body .contact-form textarea {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #081e38;
+  border: 1px solid rgba(56, 238, 255, 0.55);
+  color: #ffffff;
+  font-size: .88rem;
+  padding: .48rem .68rem;
+  min-height: 2.25rem;
+  border-radius: 8px;
+}
+
+.hall-inpanel-body .contact-form option {
+  background: #0c294b;
+  color: #ffffff;
+}
+
+.hall-inpanel-body .contact-form textarea {
+  min-height: 4.8rem;
+  max-height: 7.5rem;
+  resize: vertical;
+}
+
+.hall-inpanel-body .note,
+.hall-inpanel-body .notice {
+  background: #0b2a4d;
+  border: 1px solid rgba(56, 238, 255, 0.45);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: .82rem;
+  padding: .5rem .75rem;
+  margin: .15rem 0;
+}
+
+.hall-inpanel-body .field-help {
+  color: #c8ebff;
+  font-size: .8rem;
+  margin: 0;
+}
+
+.hall-inpanel-body .actions {
+  margin-top: .55rem;
+  gap: .5rem;
+}
+
+.hall-inpanel-body button,
+.hall-inpanel-body .button {
+  background: #005eb8;
+  color: #ffffff;
+  border: 1px solid #38eeff;
+  font-size: .86rem;
+  padding: .46rem 1rem;
+  min-height: 2.25rem;
+  border-radius: 8px;
+}
+
+.hall-inpanel-body button.secondary,
+.hall-inpanel-body .button.secondary {
+  background: rgba(0, 217, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(56, 238, 255, 0.5);
+}
+.hall-view, .hall-message { min-height: 24rem; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: white; box-shadow: 0 10px 30px rgba(23, 45, 69, 0.08); }
+.hall-view { height: clamp(26rem, calc(100dvh - 15.5rem), 48rem); position: relative; }
+.hall-view canvas { touch-action: none; cursor: grab; }
+.hall-view canvas:active { cursor: grabbing; }
+.hall-view .hall-message { position: absolute; inset: 0; }
+.hall-message { display: grid; place-content: center; justify-items: center; gap: .65rem; padding: 1rem; text-align: center; }
+.hall-message progress { width: min(12rem, 100%); accent-color: var(--blue); }
+
+/* Floating fixed footer navigation bar */
+.hall-dock-wrap {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: .9rem;
+  z-index: 40;
+  display: flex;
+  justify-content: center;
+  padding-inline: .75rem;
+  pointer-events: none;
+}
+
+.hall-dock {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: .42rem .55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 140, 255, 0.22);
+  box-shadow: 0 12px 32px rgba(23, 45, 69, 0.16), 0 0 0 1px rgba(0, 217, 255, 0.12);
+}
+
+.hall-dock::-webkit-scrollbar { display: none; }
+
+.hall-dock-group,
+.hall-dock-actions {
+  display: flex;
+  align-items: center;
+  gap: .28rem;
+  flex-shrink: 0;
+}
+
+.hall-dock-sep {
+  width: 1px;
+  height: 1.5rem;
+  background: rgba(23, 45, 69, 0.16);
+  margin-inline: .2rem;
+  flex-shrink: 0;
+}
+
+.hall-dock-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--navy);
+  font: inherit;
+  font-size: .88rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  padding: .46rem .82rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.hall-dock-btn:hover {
+  background: rgba(0, 140, 255, 0.1);
+  border-color: rgba(0, 140, 255, 0.25);
+}
+
+.hall-dock-btn:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.hall-dock-btn[aria-pressed="true"] {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+  box-shadow: 0 4px 12px rgba(23, 45, 69, 0.24), 0 0 0 1px rgba(0, 217, 255, 0.35);
+}
+
+.hall-dock-home {
+  color: #0066cc;
+}
+
+@media (max-width: 850px) {
+  .hall-layout { grid-template-columns: minmax(0, 1fr); }
+
+  /* Compact top HUD on mobile: logo + Classic on row 1, panel action cleanly on row 2 */
+  .hall-brand-bar {
+    top: .5rem;
+    left: .5rem;
+    gap: .32rem;
+  }
+  .hall-brand-logo {
+    padding: .24rem .58rem .24rem .28rem;
+    font-size: .8rem;
+    gap: .32rem;
+    min-height: 2.05rem;
+  }
+  .hall-brand-logo img {
+    width: 22px;
+    height: 22px;
+  }
+  .hall-brand-link {
+    padding: .3rem .64rem;
+    font-size: .76rem;
+    min-height: 2.05rem;
+  }
+  .hall-panel-action {
+    top: 2.95rem;
+    left: .5rem;
+    right: auto;
+  }
+  .hall-panel-action-btn {
+    font-size: .76rem;
+    padding: .3rem .72rem;
+    min-height: 2rem;
+  }
+
+  /* Zero-scroll compact wrapped mobile dock (2-3 rows) raised cleanly above Netlify badge */
+  .hall-dock {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-x: visible;
+    border-radius: 16px;
+    padding: .34rem .38rem;
+    gap: .2rem .22rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .hall-dock-group,
+  .hall-dock-actions {
+    display: contents;
+  }
+  .hall-dock-sep {
+    display: none;
+  }
+  .hall-dock-btn {
+    font-size: .72rem;
+    padding: .22rem .52rem;
+    min-height: 1.82rem;
+    line-height: 1.15;
+  }
+
+  /* Keep interactive details & Kontakt strictly inside the projected 3D panel screen on mobile */
+  .hall-inpanel-screen {
+    border-radius: 5px;
+    font-size: .74rem;
+  }
+  .hall-inpanel-head {
+    padding: .34rem .55rem;
+    gap: .35rem;
+  }
+  .hall-inpanel-kicker {
+    font-size: .64rem;
+  }
+  .hall-inpanel-close {
+    font-size: .68rem;
+    padding: .22rem .5rem;
+    min-height: 1.65rem;
+  }
+  .hall-inpanel-body {
+    padding: .48rem .6rem .65rem;
+  }
+  .hall-inpanel-body h2 {
+    font-size: .98rem;
+  }
+  .hall-inpanel-body h3 {
+    font-size: .86rem;
+  }
+  .hall-inpanel-body p,
+  .hall-inpanel-body li {
+    font-size: .75rem;
+    line-height: 1.38;
+  }
+  .hall-inpanel-body .contact-form {
+    gap: .42rem;
+  }
+  .hall-inpanel-body .contact-form label {
+    font-size: .74rem;
+  }
+  .hall-inpanel-body .contact-form input,
+  .hall-inpanel-body .contact-form select,
+  .hall-inpanel-body .contact-form textarea {
+    font-size: .76rem;
+    padding: .34rem .5rem;
+    min-height: 1.9rem;
+  }
+  .hall-inpanel-body .contact-form textarea {
+    min-height: 3.4rem;
+    max-height: 5rem;
+  }
+  .hall-inpanel-body .note,
+  .hall-inpanel-body .notice,
+  .hall-inpanel-body .field-help {
+    font-size: .72rem;
+    padding: .36rem .5rem;
+  }
+  .hall-inpanel-body button,
+  .hall-inpanel-body .button {
+    font-size: .75rem;
+    padding: .32rem .72rem;
+    min-height: 1.9rem;
+  }
+}
+
+@media (max-width: 700px), (max-height: 500px) and (pointer: coarse) {
+  .hall-page { padding-bottom: 5rem; }
+  .hall-view, .hall-message { min-height: 16rem; }
+  .hall-view { height: clamp(16rem, 56dvh, 24rem); }
+}
+
+.hall-stage { min-width: 0; }
+.hall-stage-immersive,
+.hall-stage:fullscreen {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  background: var(--light);
+}
+.hall-stage-immersive .hall-scene,
+.hall-stage-immersive .hall-player,
+.hall-stage-immersive .hall-view,
+.hall-stage:fullscreen .hall-scene,
+.hall-stage:fullscreen .hall-player,
+.hall-stage:fullscreen .hall-view {
+  flex: 1;
+  width: 100%;
+  height: 100% !important;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+}
+.hall-stage-immersive .hall-dock-wrap,
+.hall-stage:fullscreen .hall-dock-wrap {
+  position: absolute;
+  bottom: 1.1rem;
+  z-index: 60;
+}
+@media (max-width: 850px) {
+  .hall-dock-wrap,
+  .hall-stage-immersive .hall-dock-wrap,
+  .hall-stage:fullscreen .hall-dock-wrap {
+    bottom: max(3.6rem, calc(env(safe-area-inset-bottom, 0px) + 3.2rem));
+    padding-inline: .45rem;
+  }
+}
+.hall-stage-immersive .hall-overlay {
+  top: 3.8rem;
+  bottom: 5.2rem;
+  width: min(28rem, calc(100% - 2rem));
+}
+
+.hall-content .contact-form { border: 0; padding: 0; }
+.hall-content .content-detail { margin-top: .55rem; }
+
+.hall-guide {
+  position: absolute;
+  z-index: 36;
+  top: 3.95rem;
+  left: .9rem;
+  max-width: calc(100% - 1.8rem);
+}
+.hall-guide-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  padding: .25rem .35rem;
+  border: 1px solid rgba(170, 195, 223, .85);
+  border-radius: 999px;
+  background: rgba(248, 252, 255, .92);
+  box-shadow: 0 6px 18px rgba(15, 39, 68, .12);
+  backdrop-filter: blur(10px);
+}
+.hall-guide-bar.is-active {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, .25), 0 8px 20px rgba(14, 165, 233, .22);
+}
+.hall-guide-btn {
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #122b46;
+  font: 600 .76rem/1 system-ui, -apple-system, sans-serif;
+  padding: .36rem .58rem;
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease;
+}
+.hall-guide-btn:hover:not(:disabled) {
+  background: rgba(14, 165, 233, .14);
+  color: #0369a1;
+}
+.hall-guide-btn[aria-pressed='true'] {
+  background: #0ea5e9;
+  color: #fff;
+}
+.hall-guide-btn:disabled {
+  opacity: .42;
+  cursor: default;
+}
+.hall-guide-name {
+  font-weight: 700;
+}
+.hall-guide-sep {
+  width: 1px;
+  height: .95rem;
+  background: rgba(18, 43, 70, .18);
+}
+@media (max-width: 850px) {
+  .hall-guide { left: auto; right: .5rem; top: 2.95rem; }
+}
